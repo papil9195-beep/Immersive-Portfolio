@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Onileyan Muheez social preview">
+  <defs>
+    <linearGradient id="warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d28d" />
+      <stop offset="100%" stop-color="#dd9c72" />
+    </linearGradient>
+    <radialGradient id="glow" cx="35%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#22324f" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#05070b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#05070b" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect x="78" y="72" width="92" height="92" rx="28" fill="url(#warm)" />
+  <text x="124" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#05070b">OM</text>
+  <text x="208" y="118" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#f6efe4">Onileyan Muheez</text>
+  <text x="208" y="158" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#9f9789">CREATIVE DEVELOPER</text>
+  <text x="78" y="300" font-family="Arial, sans-serif" font-size="84" font-weight="700" fill="#f6efe4">
+    <tspan x="78" dy="0">Polished websites</tspan>
+    <tspan x="78" dy="92">with strong UI,</tspan>
+    <tspan x="78" dy="92">motion, and frontend.</tspan>
+  </text>
+  <text x="80" y="566" font-family="Arial, sans-serif" font-size="26" fill="#a5a096">
+    Portfolios / Launch pages / Product marketing sites
+  </text>
+  <g transform="translate(760 124) rotate(-8 180 180)">
+    <rect x="0" y="0" width="332" height="376" rx="42" fill="#0d1219" stroke="#ffffff" stroke-opacity="0.08" />
+    <rect x="24" y="24" width="284" height="328" rx="28" fill="#0a0f15" stroke="#ffffff" stroke-opacity="0.08" />
+    <rect x="44" y="48" width="110" height="18" rx="9" fill="#f2d28d" fill-opacity="0.18" />
+    <rect x="166" y="48" width="108" height="18" rx="9" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="44" y="92" width="164" height="176" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.06" />
+    <rect x="224" y="92" width="50" height="82" rx="18" fill="#7ea4ff" fill-opacity="0.14" />
+    <rect x="224" y="186" width="50" height="82" rx="18" fill="#ffffff" fill-opacity="0.04" />
+    <rect x="44" y="290" width="230" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" />
+    <circle cx="1040" cy="164" r="120" fill="#7ea4ff" fill-opacity="0.12" />
+  </g>
+</svg>
